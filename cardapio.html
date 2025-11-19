@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cardápio - Cantina Digital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Cardápio da Cantina</h1>
+  </header>
+
+  <main>
+    <section class="cardapio">
+      <h2>Cardápio do Dia</h2>
+      <div class="produtos">
+        <div class="produto">
+          <img src="coxinha.webp" alt="Coxinha">
+          <h3>Coxinha</h3>
+          <p class="preco" data-preco="5.00">R$ 5,00</p>
+          <button class="carrinho">Adicionar no Carrinho</button>
+        </div>
+
+        <div class="produto">
+          <img src="Empadas.jpg" alt="Empadas">
+          <h3>Empadas</h3>
+          <p class="preco" data-preco="4.00">R$ 4,00</p>
+          <button class="carrinho">Adicionar no Carrinho</button>
+        </div>
+
+        <div class="produto">
+          <img src="brownie.jpg" alt="Brownie">
+          <h3>Brownie</h3>
+          <p class="preco" data-preco="6.00">R$ 6,00</p>
+          <button class="carrinho">Adicionar no Carrinho</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="carrinho1">
+      <h2>Seu Carrinho</h2>
+      <ul class="lista"></ul>
+      <p class="Valor">Total: R$ 0,00</p>
+      <button class="finalizar">Finalizar (Pix)</button>
+      <button class="limpar">Limpar Carrinho</button>
+      <a href="https://wa.me/5581999999999" class="contato" target="_blank">
+        Entrar em contato com o vendedor
+      </a>
+      
+    </section>
+
+    <div class="voltar">
+      <a href="index.html">
+        <button>Voltar</button>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <p>Cantina Digital 2025</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

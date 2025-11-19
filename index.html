@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cantina Digital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Cantina Digital</h1>
+  </header>
+
+  <main>
+    <main>
+      <section class="login">
+        <h2>Login do Aluno</h2>
+        <form id="formLoginAluno">
+          <input type="text" id="loginNomeAluno" placeholder="Nome do Aluno" required>
+          <input type="text" id="loginMatriculaAluno" placeholder="Matrícula" required>
+          <button type="button" onclick="loginAluno()">Entrar</button>
+        </form>
+        <p>Não tem conta? <a href="cadastro_aluno.html">Cadastre-se como Aluno</a></p>
+      </section>
+
+
+      <section class="login">
+        <h2>Login do Vendedor</h2>
+        <form id="formLoginVendedor">
+          <input type="text" id="loginNomeVendedor" placeholder="Nome do Vendedor" required>
+          <input type="password" id="loginSenhaVendedor" placeholder="Senha" required>
+          <button type="button" onclick="loginVendedor()">Entrar</button>
+        </form>
+        <p>Não tem conta? <a href="cadastro_vendedor.html">Cadastre-se como Vendedor</a></p>
+      </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
